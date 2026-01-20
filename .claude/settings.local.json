@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx expo start:*)",
+      "Bash(ping:*)",
+      "Bash(curl:*)",
+      "Bash(powershell -Command \"[Convert]::FromBase64String\\(''iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAOklEQVR42mNgGAWjYBSMglEwCkbBKBgFo2AUjIJRMApGwSgYBaNgFIyCUTAKRsEoGAWjYBSMggEHAAAD6wABV5j7BAAAAABJRU5ErkJggg==''\\) | Set-Content -Path ''icon.png'' -Encoding Byte\")",
+      "Bash(copy icon.png favicon.png)",
+      "Bash(copy icon.png splash-icon.png)",
+      "Bash(copy:*)",
+      "Bash(dir:*)",
+      "Bash(powershell -Command \"$bytes = [byte[]]\\(137,80,78,71,13,10,26,10,0,0,0,13,73,72,68,82,0,0,0,32,0,0,0,32,8,6,0,0,0,115,122,122,244,0,0,0,73,73,68,65,84,120,156,237,206,49,13,0,32,12,4,65,183,255,159,134,68,36,70,96,39,240,38,186,186,183,82,85,27,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,128,29,3,7,0,1,183,168,68,143,0,0,0,0,73,69,78,68,174,66,96,130\\); [IO.File]::WriteAllBytes\\(''favicon.png'', $bytes\\)\")",
+      "Bash(npm install:*)",
+      "Bash(npx expo install --fix)",
+      "Bash(npx expo url:*)",
+      "Bash(npx expo doctor)",
+      "Bash(npx expo-doctor:*)",
+      "Bash(npx expo install react-native-worklets)",
+      "Bash(timeout:*)",
+      "Bash(npx expo install expo-media-library)",
+      "Bash(eas whoami:*)",
+      "Bash(eas build:*)",
+      "Bash(eas init:*)",
+      "Bash(git rev-parse:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}
